@@ -125,6 +125,6 @@
     <string name="running_apps">Em execução</string>
     <string name="installed_apps">Instalados</string>
     <string name="include_system_apps">Sistema</string>
-    <string name="running_apps_unavailable">O Android 5.0 e versões posteriores não conseguem enumerar com segurança outros apps em execução. Use Instalados.</string>
+    <string name="running_apps_unavailable">O Android 5.0 e versões posteriores não conseguem listar de forma confiável outros apps em execução. Use Instalados.</string>
 
 </resources>
